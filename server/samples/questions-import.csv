@@ -1,0 +1,4 @@
+subject,topic,language,prompt,optionA,optionB,optionC,optionD,correct,difficulty
+General Knowledge,India,en,What is the capital of India?,Mumbai,New Delhi,Kolkata,Chennai,b,medium
+General Knowledge,Space,en,Which planet is the Red Planet?,Venus,Mars,Jupiter,Saturn,b,easy
+Physics,Units,en,SI unit of force is?,Joule,Newton,Watt,Pascal,b,medium
